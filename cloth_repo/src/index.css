@@ -1,0 +1,241 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Jayadev Cloth Store Design System - Premium Fashion Theme */
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --background: 0 0% 100%;
+    --foreground: 220 13% 13%;
+
+    /* Card & Surface Colors */
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 13%;
+
+    /* Popover Colors */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 13%;
+
+    /* Primary Brand - Deep Blue */
+    --primary: 214 84% 56%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 214 84% 46%;
+
+    /* Secondary Brand - Vibrant Orange */
+    --secondary: 32 95% 44%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-hover: 32 95% 34%;
+
+    /* Muted Colors */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    /* Accent Colors */
+    --accent: 214 32% 91%;
+    --accent-foreground: 214 84% 56%;
+
+    /* Status Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 98%;
+
+    /* Border & Input */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 214 84% 56%;
+
+    /* Design Tokens */
+    --radius: 0.75rem;
+    --radius-sm: 0.5rem;
+    --radius-lg: 1rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(214 84% 56%), hsl(214 84% 46%));
+    --gradient-secondary: linear-gradient(135deg, hsl(32 95% 44%), hsl(32 95% 34%));
+    --gradient-hero: linear-gradient(135deg, hsl(214 84% 56%), hsl(245 58% 51%));
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%), hsl(220 14% 96%));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(220 13% 13% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(220 13% 13% / 0.1), 0 2px 4px -1px hsl(220 13% 13% / 0.06);
+    --shadow-lg: 0 10px 15px -3px hsl(220 13% 13% / 0.1), 0 4px 6px -2px hsl(220 13% 13% / 0.05);
+    --shadow-xl: 0 20px 25px -5px hsl(220 13% 13% / 0.1), 0 10px 10px -5px hsl(220 13% 13% / 0.04);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s ease;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 220 13% 13%;
+    --sidebar-primary: 214 84% 56%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 220 14% 96%;
+    --sidebar-accent-foreground: 220 13% 13%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 214 84% 56%;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Core Colors */
+    --background: 220 13% 9%;
+    --foreground: 0 0% 98%;
+
+    /* Card & Surface Colors */
+    --card: 220 13% 11%;
+    --card-foreground: 0 0% 98%;
+
+    /* Popover Colors */
+    --popover: 220 13% 11%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary Brand - Deep Blue */
+    --primary: 214 84% 66%;
+    --primary-foreground: 220 13% 9%;
+    --primary-hover: 214 84% 56%;
+
+    /* Secondary Brand - Vibrant Orange */
+    --secondary: 32 95% 54%;
+    --secondary-foreground: 220 13% 9%;
+    --secondary-hover: 32 95% 44%;
+
+    /* Muted Colors */
+    --muted: 220 13% 15%;
+    --muted-foreground: 220 9% 65%;
+
+    /* Accent Colors */
+    --accent: 220 13% 15%;
+    --accent-foreground: 214 84% 66%;
+
+    /* Status Colors */
+    --destructive: 0 84% 70%;
+    --destructive-foreground: 220 13% 9%;
+    --success: 142 76% 46%;
+    --success-foreground: 220 13% 9%;
+    --warning: 38 92% 60%;
+    --warning-foreground: 220 13% 9%;
+
+    /* Border & Input */
+    --border: 220 13% 15%;
+    --input: 220 13% 15%;
+    --ring: 214 84% 66%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(214 84% 66%), hsl(214 84% 56%));
+    --gradient-secondary: linear-gradient(135deg, hsl(32 95% 54%), hsl(32 95% 44%));
+    --gradient-hero: linear-gradient(135deg, hsl(214 84% 66%), hsl(245 58% 61%));
+    --gradient-card: linear-gradient(135deg, hsl(220 13% 11%), hsl(220 13% 15%));
+
+    /* Sidebar */
+    --sidebar-background: 220 13% 9%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 214 84% 66%;
+    --sidebar-primary-foreground: 220 13% 9%;
+    --sidebar-accent: 220 13% 15%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 220 13% 15%;
+    --sidebar-ring: 214 84% 66%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  /* Jayadev Cloth Store Component Styles */
+  .btn-primary {
+    @apply bg-primary hover:bg-primary-hover text-primary-foreground font-medium px-6 py-2.5 rounded-lg transition-all duration-200 hover:shadow-md;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary hover:bg-secondary-hover text-secondary-foreground font-medium px-6 py-2.5 rounded-lg transition-all duration-200 hover:shadow-md;
+  }
+
+  .card-product {
+    @apply bg-card border border-border rounded-lg p-4 hover:shadow-lg transition-all duration-300 hover:-translate-y-1;
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-bounce-subtle {
+    animation: bounce-subtle 2s infinite;
+  }
+}
+
+@layer utilities {
+  .shadow-elegant {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes bounce-subtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
